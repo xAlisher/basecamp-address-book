@@ -6,6 +6,7 @@
   "author": "xAlisher",
   "type": "ui_qml",
   "category": "social",
+  "icon": "src/icons/address_book.png",
   "view": "qml/Main.qml",
   "dependencies": [],
   "provides": [
