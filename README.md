@@ -2,7 +2,10 @@
 
 Names for Logos Blockchain addresses, kept on your device, and offered to other apps when they ask for a recipient.
 
-It provides the `blockchain.receive_address` intent. In the Blockchain app's Transfer, **Other app** asks for it; Basecamp lets you choose which app answers, and Address book sends back the contact you pick (`{ address, label }`).
+It provides two intents, and Basecamp lets you choose which app answers each:
+
+- `blockchain.receive_address`: the Blockchain app's Transfer → **Other app** gets a contact's address (`{ address, label }`).
+- `lez.deposit_target`: the Blockchain app's Bridge → **Choose LEZ account** gets a contact's LEZ deposit code (`{ deposit_code, label }`), so you can bridge straight to someone.
 
 ![Basecamp's chooser listing two apps that answer blockchain.receive_address](https://raw.githubusercontent.com/xAlisher/bc-journeys/main/evidence/2026-12-02/recipient-chooser.png)
 
@@ -16,7 +19,7 @@ Install the `.lgx` from Basecamp's Package Manager (Install from file). It's uns
 
 ## Status
 
-A prototype for testnet: QML only, contacts stored locally, one intent. Next: answering `lez.deposit_target` with a contact's LEZ deposit code, so you can bridge straight to someone.
+A prototype for testnet: QML only, contacts stored locally, one intent. Contacts carry a Blockchain address, a LEZ deposit code, or both.
 
 ## License
 
