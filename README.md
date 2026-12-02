@@ -1,6 +1,6 @@
 # Address book for Logos Basecamp
 
-Names for Logos Blockchain addresses, kept on your device, and offered to other apps when they ask for a recipient.
+Your contacts' Logos Blockchain addresses and LEZ deposit codes, kept on your device, and offered to other apps when they ask for a recipient or a LEZ account.
 
 It provides two intents, and Basecamp lets you choose which app answers each:
 
