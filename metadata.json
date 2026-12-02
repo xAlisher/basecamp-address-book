@@ -1,8 +1,8 @@
 {
   "name": "address_book_ui",
   "display_name": "Address book",
-  "version": "0.1.0",
-  "description": "Your contacts' Logos Blockchain addresses, shared with apps that ask for a recipient",
+  "version": "0.2.0",
+  "description": "Your contacts' Logos Blockchain addresses and LEZ deposit codes, shared with apps that ask for a recipient",
   "author": "xAlisher",
   "type": "ui_qml",
   "category": "social",
@@ -12,6 +12,10 @@
   "provides": [
     {
       "intent": "blockchain.receive_address",
+      "params": []
+    },
+    {
+      "intent": "lez.deposit_target",
       "params": []
     }
   ]
