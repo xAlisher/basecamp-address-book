@@ -1,0 +1,17 @@
+{
+  "name": "address_book_ui",
+  "display_name": "Address book",
+  "version": "0.1.0",
+  "description": "Your contacts' Logos Blockchain addresses, shared with apps that ask for a recipient",
+  "author": "xAlisher",
+  "type": "ui_qml",
+  "category": "social",
+  "view": "qml/Main.qml",
+  "dependencies": [],
+  "provides": [
+    {
+      "intent": "blockchain.receive_address",
+      "params": []
+    }
+  ]
+}
