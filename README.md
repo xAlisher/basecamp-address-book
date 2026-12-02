@@ -19,7 +19,7 @@ Install the `.lgx` from Basecamp's Package Manager (Install from file). It's uns
 
 ## Status
 
-A prototype for testnet: QML only, contacts stored locally, one intent. Contacts carry a Blockchain address, a LEZ deposit code, or both.
+A prototype for testnet: QML only, contacts stored locally. Contacts carry a Blockchain address, a LEZ deposit code, or both.
 
 ## License
 
